@@ -1,0 +1,4 @@
+ErdosWidth.lean:39:34: warning: unused name: h6
+'ErdosT3.exact_width_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosT3.positive_prefix' depends on axioms: [propext, Quot.sound]
+'ErdosT3.safe_odd_width_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]

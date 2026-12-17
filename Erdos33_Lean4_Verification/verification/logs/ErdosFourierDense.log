@@ -1,0 +1,3 @@
+'ErdosT3.bounded_functionals_tendsto_of_dense_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosT3.torus_functionals_tendsto_of_fourier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosT3.torus_probability_tendsto_of_fourier' depends on axioms: [propext, Classical.choice, Quot.sound]

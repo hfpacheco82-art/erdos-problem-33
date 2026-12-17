@@ -1,0 +1,3 @@
+'ErdosT3.unit_circle_open_arc_haar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosT3.unit_circle_open_arc_null_frontier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosT3.unit_circle_open_arc_membership' depends on axioms: [propext, Classical.choice, Quot.sound]

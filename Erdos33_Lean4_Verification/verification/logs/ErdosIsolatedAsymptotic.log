@@ -1,0 +1,1 @@
+'ErdosT3.isolated_discontinuous_liminf' depends on axioms: [propext, Classical.choice, Quot.sound]

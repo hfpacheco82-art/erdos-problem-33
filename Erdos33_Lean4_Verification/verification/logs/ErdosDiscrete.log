@@ -1,0 +1,16 @@
+ErdosDiscrete.lean:52:30: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+ErdosDiscrete.lean:62:42: warning: unused variable `hu`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+ErdosDiscrete.lean:62:53: warning: unused variable `hv`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'ErdosT3.square_mod_four' depends on axioms: [propext, Quot.sound]
+'ErdosT3.no_cross_family' depends on axioms: [propext, Quot.sound]
+'ErdosT3.no_common_shift' depends on axioms: [propext, Quot.sound]
+'ErdosT3.private_forces_retention' depends on axioms: [propext]
+'ErdosT3.private_forces_repair' depends on axioms: [propext]
+'ErdosT3.factor_forward' depends on axioms: [propext, Quot.sound]
+'ErdosT3.factor_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosT3.factor_owner_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosT3.weighted_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosT3.stability_intersection' depends on axioms: [propext, Quot.sound]

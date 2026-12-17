@@ -1,0 +1,1 @@
+The archived types and axiom sets are a historical baseline for the 117 named Lean declarations, using the release identifiers. The independent verification in verification/ compares against this baseline using a fresh compilation of the release sources.

@@ -1,0 +1,3 @@
+'ErdosT3.replacement_power_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosT3.finite_substitute_divisor_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosT3.finite_replacement_height' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+Companion manuscript revision: v11
+Current companion PDF SHA-256: 4ff951ca48db354a672d89889670ab1f2330b466ad4cd570f497a4910818fa1b
+Previously verified companion PDF SHA-256: 44f36469ba5222446c3c1fae5b06b2bff858c6647f87c03159095af06b7e2407
+Original certified supplement SHA-256: 0cbe65aff1caae6461443e7cebcb248e6d91c4c7aef177f207f1fdecca7e62c0
+All 16 numbered mathematical environments and their numbering are identical to the preceding manuscript. The four written proof clarifications leave all statements and hypotheses unchanged. All 133 source modules, the article map, the verification driver, the pinned dependencies and the independent compiler logs are byte-identical to the original certified supplement. The original replay result and historical PDF hash are retained in REPLAY_RESULT.txt. The PDF-page column in Article_scope_review.tsv refers to that earlier manuscript.
+The current PDF linkage and archive integrity were checked separately. No fresh Lean compilation was performed for this editorial revision. The prior successful source compilation remains the evidence for these unchanged formal sources.

@@ -1,0 +1,8 @@
+ErdosFiniteFejer.lean:153:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ErdosFiniteFejer.lean:231:31: warning: unused variable `hσ'`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+ErdosFiniteFejer.lean:263:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ErdosFiniteFejer.lean:334:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`

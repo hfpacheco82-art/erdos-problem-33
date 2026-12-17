@@ -1,0 +1,5 @@
+'SquareResidual.width_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareResidual.sumw_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareResidual.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareResidual.constants_4_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareResidual.constants_27_20' depends on axioms: [propext, Classical.choice, Quot.sound]

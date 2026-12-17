@@ -1,0 +1,2 @@
+ErdosExteriorCapacity.lean:62:17: warning: unused variable `ha`
+note: this linter can be disabled with `set_option linter.unusedVariables false`

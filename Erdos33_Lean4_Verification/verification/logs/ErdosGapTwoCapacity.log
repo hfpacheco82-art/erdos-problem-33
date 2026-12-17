@@ -1,0 +1,2 @@
+'ErdosT3.gap_two_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosT3.gap_two_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]

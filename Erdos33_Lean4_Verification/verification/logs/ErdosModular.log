@@ -1,0 +1,2 @@
+'ErdosT3.gap_one_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosT3.two_window_symmDiff' depends on axioms: [propext, Classical.choice, Quot.sound]

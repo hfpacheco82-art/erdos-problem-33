@@ -1,0 +1,10 @@
+ErdosMomentPhysicalMain.lean:35:28: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+ErdosMomentPhysicalMain.lean:35:28: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+ErdosMomentPhysicalMain.lean:29:26: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ErdosMomentPhysicalMain.lean:115:24: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ErdosMomentPhysicalMain.lean:117:22: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`

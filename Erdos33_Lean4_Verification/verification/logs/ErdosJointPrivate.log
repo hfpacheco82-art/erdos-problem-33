@@ -1,0 +1,2 @@
+ErdosJointPrivate.lean:9:5: warning: unused variable `hi`
+note: this linter can be disabled with `set_option linter.unusedVariables false`

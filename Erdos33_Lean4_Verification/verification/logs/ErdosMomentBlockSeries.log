@@ -1,0 +1,7 @@
+Try this: ring_nf
+ErdosMomentBlockSeries.lean:28:29: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+ErdosMomentBlockSeries.lean:28:29: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+ErdosMomentBlockSeries.lean:47:27: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`

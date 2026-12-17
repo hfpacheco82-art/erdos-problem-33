@@ -1,0 +1,57 @@
+'ErdosT3.AuditV03.wide_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosT3.AuditV03.floor_repair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosT3.AuditV03.private_contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+@wide_lower : ∀ {m r : ℕ} {q : ℝ} [inst : NeZero m] (P : PeriodicCycle m r q) (W : ℕ → ℕ) (seed : Finset ℕ) (s : ℝ),
+  1 < s →
+    optPoly s = 0 →
+      (∀ (a : ZMod m), ∃ i, a ∈ (P.F i).Q) →
+        (∀ᶠ (n : ℕ) in atTop,
+            let f := P.F (P.phase n);
+            let L := P.lo n;
+            let D := familyBase q (P.θ (P.phase n)) (n / r + 1) - L;
+            isolatedPeriodicCover m f.S f.Q L D (W n)) →
+          ∀ z < constant s, ∀ (N : ℕ), ∃ X ≥ N, z < subsetRatio (P.largerOffsets W seed) X
+floor_repair : ∀ (s : ℝ),
+  4 / 3 ≤ s →
+    b s 1 = 1 →
+      ∀ (k : ℕ),
+        let d := b s (k + 2) - b s k;
+        let t := d.sqrt;
+        let c := lo s k + 4 * (d - t ^ 2);
+        c ∈ block s k ∧
+          0 < t ∧
+            lo s (k + 2) = c + (2 * t) ^ 2 ∧
+              ∀ n ≥ 4 * b s (k + 2), ∃ a v, (ExteriorOffset s k a ∨ a = c) ∧ 0 < v ∧ n = a + v ^ 2
+private_contract : ∀ (s : ℝ),
+  4 / 3 ≤ s →
+    ∀ (ε : ℝ),
+      0 < ε →
+        ε < 1 / 2 →
+          ∃ α β c₀,
+            0 < α ∧
+              α < β ∧
+                0 < c₀ ∧
+                  (∀ᶠ (k : ℕ) in atTop,
+                      ∀ i < w s k,
+                        ε * ↑(w s k) ≤ ↑i →
+                          ↑i ≤ (1 - ε) * ↑(w s k) →
+                            c₀ * s ^ k ≤ ↑(#(targets s α β k i)) ∧
+                              ∀ n ∈ targets s α β k i,
+                                4 * b s k ≤ n ∧
+                                  n < 4 * b s (k + 2) + 2 ∧
+                                    ∃ v,
+                                      A s (ownerOffset s k i) ∧
+                                        n = ownerOffset s k i + v ^ 2 ∧
+                                          ∀ (a : ℕ), A s a → ∀ (u : ℕ), n = a + u ^ 2 → a = ownerOffset s k i ∧ u = v) ∧
+                    ∀ (η : ℝ),
+                      0 < η →
+                        ∃ C,
+                          0 < C ∧
+                            ∀ᶠ (k : ℕ) in atTop,
+                              ∀ i < w s k,
+                                ε * ↑(w s k) ≤ ↑i →
+                                  ↑i ≤ (1 - ε) * ↑(w s k) →
+                                    ∀ (D : Finset ℕ),
+                                      ownerOffset s k i ∉ D →
+                                        (∀ n ∈ targets s α β k i, ∃ d ∈ D, ∃ u, n = d + u ^ 2) →
+                                          C * ↑(b s k) ^ (1 / 2 - η) ≤ ↑(#D)

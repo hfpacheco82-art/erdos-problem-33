@@ -1,0 +1,10 @@
+ErdosPhaseWindow.lean:144:70: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ErdosPhaseWindow.lean:264:76: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ErdosPhaseWindow.lean:357:22: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ErdosPhaseWindow.lean:372:5: warning: unused variable `hM`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+ErdosPhaseWindow.lean:408:76: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`

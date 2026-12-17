@@ -1,0 +1,11 @@
+Independent replay of the Lean 4 supplement — article v10
+Lean 4.19.0 (6caaee842e94); Mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b
+Input archive SHA-256: 572b528f417b40d9b1bbdcdb4f171e5e1838f7df3a143ef910532df8c0d454b0
+Companion PDF SHA-256: 44f36469ba5222446c3c1fae5b06b2bff858c6647f87c03159095af06b7e2407
+133 proof modules compiled from source in a fresh project-object directory: EXIT 0
+VerifyArticle.lean: EXIT 0; 117 distinct types and transitive axiom sets match the archived evidence
+120 associations across 16 article environments; declaration origins verified
+Kernel theorem roots: 1577; axiom union: propext, Quot.sound, Classical.choice
+Additional traversal: 1776 safe project kernel constants, 65 unsafe/nonkernel entries not used as roots; axiom union: propext, Quot.sound, Classical.choice; EXIT 0
+Mathlib checkout and all eight pinned dependency checkouts matched their revisions, with no tracked changes.
+Source files and manuscript were not edited. The archive contains neither the manuscript PDF nor compiled binaries.

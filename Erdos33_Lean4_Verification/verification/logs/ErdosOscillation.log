@@ -1,0 +1,10 @@
+ErdosOscillation.lean:70:8: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+ErdosOscillation.lean:70:8: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+ErdosOscillation.lean:58:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ErdosT3.phasor_sum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosT3.oscillatory_sum_by_parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosT3.oscillatory_sum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosT3.oscillatory_ratio_variation' depends on axioms: [propext, Classical.choice, Quot.sound]

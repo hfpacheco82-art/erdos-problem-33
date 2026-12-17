@@ -1,0 +1,8 @@
+ErdosQuantitativeArc.lean:10:58: warning: unused variable `hp`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+ErdosQuantitativeArc.lean:91:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ErdosQuantitativeArc.lean:102:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ErdosQuantitativeArc.lean:120:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`

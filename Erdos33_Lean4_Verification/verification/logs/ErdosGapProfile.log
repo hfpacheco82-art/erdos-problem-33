@@ -1,0 +1,4 @@
+'ErdosT3.gapTerm_original' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosT3.gapTerm_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosT3.gap_log_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosT3.gap_profile_analytic' depends on axioms: [propext, Classical.choice, Quot.sound]

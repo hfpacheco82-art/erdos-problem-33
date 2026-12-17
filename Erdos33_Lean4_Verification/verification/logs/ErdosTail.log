@@ -1,0 +1,3 @@
+'ErdosT3.split_cover_arbitrary_residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosT3.square_window_tail_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosT3.even_target_normalization' depends on axioms: [propext, Classical.choice, Quot.sound]

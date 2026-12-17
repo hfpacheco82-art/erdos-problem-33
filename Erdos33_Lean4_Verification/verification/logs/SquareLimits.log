@@ -1,0 +1,4 @@
+'SquareResidual.upper_eventually' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareResidual.endpoint_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareResidual.certified_4_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareResidual.certified_27_20' depends on axioms: [propext, Classical.choice, Quot.sound]

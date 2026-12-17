@@ -1,0 +1,3 @@
+'SquareResidual.certified_real_4_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareResidual.certified_real_27_20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareResidual.reference_cost_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]

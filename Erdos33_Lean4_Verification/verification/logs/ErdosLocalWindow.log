@@ -1,0 +1,3 @@
+'ErdosT3.local_isolated_cover_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosT3.local_square_hit_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosT3.local_isolated_cover_window' depends on axioms: [propext, Classical.choice, Quot.sound]

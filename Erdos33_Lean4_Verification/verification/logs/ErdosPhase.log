@@ -1,0 +1,5 @@
+ErdosPhase.lean:67:5: warning: unused variable `hC`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'ErdosT3.heterogeneous_unique_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosT3.heterogeneous_peak_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosT3.heterogeneous_ratio_realization' depends on axioms: [propext, Classical.choice, Quot.sound]

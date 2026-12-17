@@ -1,0 +1,1 @@
+'ErdosT3.divisor_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]

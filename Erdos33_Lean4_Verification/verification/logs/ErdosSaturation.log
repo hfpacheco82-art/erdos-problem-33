@@ -1,0 +1,2 @@
+'ErdosT3.gap_two_saturation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosT3.gap_two_single_residue_class' depends on axioms: [propext, Classical.choice, Quot.sound]

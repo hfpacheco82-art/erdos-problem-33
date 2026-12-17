@@ -1,0 +1,4 @@
+'ErdosT3.quadratic_phase_not_locally_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosT3.phaseJet_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosT3.phaseJet_iterated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosT3.shifted_derivative_detects' depends on axioms: [propext, Classical.choice, Quot.sound]

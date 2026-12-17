@@ -1,0 +1,4 @@
+SquareCount.lean:55:5: warning: unused variable `hK`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'SquareResidual.count_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareResidual.count_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

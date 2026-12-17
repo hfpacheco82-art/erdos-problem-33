@@ -1,0 +1,12 @@
+ErdosE01.lean:137:18: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ErdosE01.lean:149:42: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ErdosT3.prefix_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosT3.both_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosT3.both_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosT3.minimum_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosT3.minimum_width_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosT3.optimal_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosT3.rational_improvement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosT3.rational_construction' depends on axioms: [propext, Classical.choice, Quot.sound]

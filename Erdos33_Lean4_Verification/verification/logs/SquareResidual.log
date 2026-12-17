@@ -1,0 +1,6 @@
+SquareResidual.lean:52:14: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+SquareResidual.lean:93:22: warning: unused variable `hM`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'SquareResidual.covers_4_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareResidual.covers_27_20' depends on axioms: [propext, Classical.choice, Quot.sound]

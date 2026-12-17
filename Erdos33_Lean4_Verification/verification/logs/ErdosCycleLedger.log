@@ -1,0 +1,10 @@
+ErdosCycleLedger.lean:57:4: warning: 'change (∑ n ∈ range k, W n) / q ^ k + (∑ i ∈ range (p + 1), w (r * k + i)) / q ^ k = _' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+ErdosCycleLedger.lean:39:51: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ErdosCycleLedger.lean:52:26: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ErdosCycleLedger.lean:76:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ErdosCycleLedger.lean:81:67: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`

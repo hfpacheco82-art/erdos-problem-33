@@ -1,0 +1,2 @@
+ErdosQuantitativeResonance.lean:72:19: warning: unused variable `hB`
+note: this linter can be disabled with `set_option linter.unusedVariables false`

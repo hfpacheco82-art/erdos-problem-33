@@ -1,0 +1,9 @@
+ErdosMomentProfile.lean:53:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ErdosMomentProfile.lean:57:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ErdosMomentProfile.lean:70:28: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ErdosT3.moment_term_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosT3.moment_profile_analytic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosT3.moment_phase_seam' depends on axioms: [propext, Classical.choice, Quot.sound]

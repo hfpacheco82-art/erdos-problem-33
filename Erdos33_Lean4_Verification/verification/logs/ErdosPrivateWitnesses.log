@@ -1,0 +1,4 @@
+ErdosPrivateWitnesses.lean:40:5: warning: unused variable `he`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+ErdosPrivateWitnesses.lean:40:18: warning: unused variable `he₁`
+note: this linter can be disabled with `set_option linter.unusedVariables false`

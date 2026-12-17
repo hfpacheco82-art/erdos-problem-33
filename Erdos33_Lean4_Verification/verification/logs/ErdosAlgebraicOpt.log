@@ -1,0 +1,9 @@
+ErdosAlgebraicOpt.lean:75:42: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ErdosT3.P_strict_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosT3.optPoly_cost_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosT3.optPoly_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosT3.optPoly_strictMono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosT3.optPoly_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosT3.b1_optPoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosT3.algebraic_construction' depends on axioms: [propext, Classical.choice, Quot.sound]

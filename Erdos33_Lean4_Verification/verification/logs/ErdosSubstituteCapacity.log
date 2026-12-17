@@ -1,0 +1,2 @@
+ErdosSubstituteCapacity.lean:49:18: warning: unused variable `hα`
+note: this linter can be disabled with `set_option linter.unusedVariables false`

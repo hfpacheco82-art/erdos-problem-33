@@ -1,0 +1,2 @@
+ErdosPeriodicWidth.lean:20:5: warning: unused variable `hg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`

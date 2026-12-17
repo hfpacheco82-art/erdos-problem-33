@@ -1,0 +1,3 @@
+'ErdosT3.pair_fiber_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosT3.collision_finite_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosT3.internal_energy_count' depends on axioms: [propext, Classical.choice, Quot.sound]
