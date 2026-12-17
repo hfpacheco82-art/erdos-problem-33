@@ -39,7 +39,7 @@ This work is deposited on Zenodo: [doi:10.5281/zenodo.25164742](https://doi.org/
 
 ## AI assistance
 
-As declared in the article: AI tools assisted with mathematical research, proof development, verification and manuscript preparation. The author directed the research and takes full responsibility for the final work.
+As declared in the article: "The author acknowledges the use of artificial intelligence in the preparation of the manuscript, translation and its formal verification in Lean 4. The author assumes full responsibility for the scientific content."
 
 ## Licence
 
